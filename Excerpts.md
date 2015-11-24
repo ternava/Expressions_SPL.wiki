@@ -1,1 +1,1 @@
-##### excerpts of variability implementation from three case studies
+##### Excerpts of variability implementation from three case studies
