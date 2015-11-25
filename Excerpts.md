@@ -1,10 +1,12 @@
 ##### Excerpts of variability implementation from three case studies
 
-Default variant of _(Un)Weighted_ :
+###Graph SPL
+
+##### Excerpt 1: Default variant of _Unweighted_ :
 
 ```scala
 object Conf {
-   /* default variant - WEIGHTED - will be resolved during compile time */
+   /* variant - WEIGHTED - will be resolved during compile time */
    final val WEIGHTED: Boolean = true 
  }
 
