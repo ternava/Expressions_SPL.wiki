@@ -2,7 +2,7 @@
 
 ###Graph SPL
 
-##### Excerpt 1: Default variant of _Unweighted_ :
+##### Excerpt 1: The _Unweighted_ default variant:
 
 ```scala
 object Conf {
