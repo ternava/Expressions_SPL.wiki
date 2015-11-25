@@ -61,7 +61,7 @@ abstract class Graph extends GraphA {
 class ConcreteGraph extends Graph {
 
   /* start: strategy pattern
-   * Directed and Undirected features */
+   * Directed and Unweighted features */
   def adddirectededge(s: Vertex, d: Vertex, w: Int) = {
     val edge = new Edge(s, d)
 
