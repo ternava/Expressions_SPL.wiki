@@ -1,6 +1,5 @@
 #### Case Studies
 --
-
 The used case studies for experimenting with the _variability realization techniques_ in implementation. Links from them show the source of the case studies introduced as an SPL. Also, additional links show some supported references which we used.
 * [Arcade Game Maker SPL](http://www.sei.cmu.edu/productlines/ppl/)
 * [Microwave Oven SPL](http://dl.acm.org/citation.cfm?id=983234)
@@ -9,10 +8,12 @@ The used case studies for experimenting with the _variability realization techni
 
 Their **Feature Models** can be found [here](https://github.com/ternava/Expressions_SPL/wiki/Feature-Models).
 
+
 #### Realizations 
 --
 The available code from the case studies:
 * [Expressions SPL](https://github.com/ternava/Expressions_SPL)
+
 
 #### Excerpts
 --
