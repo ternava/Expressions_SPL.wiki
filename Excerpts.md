@@ -105,3 +105,71 @@ Part of code for selecting one of the variants of **Type**. Also, the default **
   /* end: strategy pattern */
 }
 ```
+
+#### Excerpt 2: Implementation of _Exclude_ constraint
+```scala
+/*start: Factory pattern*/
+/*The use of overloading*/
+
+  private class Directed extends Graph {
+```
+```scala
+    /* is used for the exclude constraint */
+    val TYPE = "directed"
+```
+```scala
+    //unweighted
+    def addedge(s: Vertex, d: Vertex) =
+      {
+        //....
+      }
+    
+    //weighted
+    def addedge(s: Vertex, d: Vertex, w: Int) =
+      {
+        //...
+      }
+    
+   
+  }
+  private class Undirected extends Graph {
+```
+```scala
+    /* is used for the exclude constraint */
+    val TYPE = "undirected"
+```
+```scala
+    //unweighted
+    def addedge(s: Vertex, d: Vertex) = {
+      //...
+    }
+    
+    //weighted
+    def addedge(s: Vertex, d: Vertex, w: Int) = {
+      //...
+    }
+
+  }
+object Graph {
+  //the 'factory' method
+  def apply(kind: String): Graph = kind match {
+    case "directed" => return new Directed
+    case "undirected" => return new Undirected
+    case _ => throw new RuntimeException("the graph can be only directed or undirected!")
+  }
+}
+/*end: Factory Pattern*/
+```
+The **Exclude** constrain by Exception Handling
+```scala
+class Prims() {
+
+  def prim(graph: Graph, vertex: Vertex): List[Edge] = {
+
+    /* Prim's algorithm only works on Undirected graphs: 
+       the Exclude constrain */
+    if (graph.TYPE == "directed")
+      throw (new IllegalArgumentException("Undirected graphs only."));
+    //....
+}
+```
