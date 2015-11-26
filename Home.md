@@ -8,10 +8,12 @@ The used case studies for experimenting with the _variability realization techni
 
 Their **Feature Models** can be found [here](https://github.com/ternava/Expressions_SPL/wiki/Feature-Models).
 
-#### Realizations (accessed code) 
+#### Realizations 
+<hr>
+The available code from the case studies:
 * [Expressions SPL](https://github.com/ternava/Expressions_SPL)
 
-#### Excerpts (from Graph SPL)
-
+#### Excerpts
+Some excerpts from the variability implementation in the Graph SPL:
 * [**Unweighted** default variant](https://github.com/ternava/Expressions_SPL/wiki/Excerpts:-Graph-SPL#excerpt-1-the-unweighted-default-variant)
 * [**Exclude** constraint](https://github.com/ternava/Expressions_SPL/wiki/Excerpts:-Graph-SPL#excerpt-2-implementation-of-exclude-constraint)
