@@ -2,14 +2,17 @@
 
 ###Graph SPL
 
-##### Excerpt 1: The _Unweighted_ default variant:
+#### Excerpt 1: The _Unweighted_ default variant:
 
+_Variation point_: **Weight**
 ```scala
 object Conf {
    /* variant - WEIGHTED - will be resolved during compile time */
    final val WEIGHTED: Boolean = true 
  }
-
+```
+Other part of the common code...
+```scala
 class Vertex(val label: Char) {
   var wasVisited: Boolean = false
   def printvertex = println(label)
@@ -58,6 +61,9 @@ abstract class Graph extends GraphA {
   }
 
 }
+```
+Implementation of variants for **Type** and **Weight** _variation points_
+```scala
 class ConcreteGraph extends Graph {
 
   /* start: strategy pattern
@@ -90,6 +96,9 @@ class ConcreteGraph extends Graph {
     addtoadjacencymatrix(edge1)
     addtoadjacencymatrix(edge2)
   }
+```
+Part of code for selecting one of the variants of **Type**. Also, the default **Unweighted** variant of the **Weight** _variation point_. It is made default by resolving the value of the `w: Int = 1`.
+```scala
  /* default variant - UNWEIGHTED - is selected it will be resolved at programming time */
   def addedge(callback: (Vertex, Vertex, Int) => Unit,
               x: Vertex, y: Vertex, w: Int = 1) = callback(x, y, w)
