@@ -2,7 +2,7 @@
 
 ######1. <i>Expressions problem Software Product Line</i> (EPL)
 
-![EPL](https://github.com/Xheva/Expressions_SPL/blob/master/images/ExpressionsSPL.png)
+![EPL](https://github.com/ternava/Expressions_SPL/blob/master/images/ExpressionsSPL.png)
 
 ######2. _Graph Software Product Line_
 
