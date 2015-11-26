@@ -2,7 +2,7 @@
 
 ###Graph SPL
 
-#### Excerpt 1: The _Unweighted_ default variant:
+#### Excerpt 1: The _Unweighted_ default variant
 Is shown the implementation of the **Unweighted** variant as a default variant.
 
 _Variation point_: **Weight**
