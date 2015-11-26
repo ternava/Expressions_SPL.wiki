@@ -10,5 +10,5 @@
 
 #### Excerpts (from Graph SPL)
 
-* [Unweighted default variant](https://github.com/ternava/Expressions_SPL/wiki/Excerpts:-Graph-SPL#excerpt-1-the-unweighted-default-variant)
-* [Exclude constraint](https://github.com/ternava/Expressions_SPL/wiki/Excerpts:-Graph-SPL#excerpt-2-implementation-of-exclude-constraint)
+* [**Unweighted** default variant](https://github.com/ternava/Expressions_SPL/wiki/Excerpts:-Graph-SPL#excerpt-1-the-unweighted-default-variant)
+* [**Exclude** constraint](https://github.com/ternava/Expressions_SPL/wiki/Excerpts:-Graph-SPL#excerpt-2-implementation-of-exclude-constraint)
