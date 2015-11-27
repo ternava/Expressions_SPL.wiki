@@ -1,8 +1,9 @@
 ##### Excerpts of variability implementation from three case studies
 
-###Graph SPL
+##Graph SPL
 
 #### Excerpt 1: The _Unweighted_ default variant
+--
 Is shown the implementation of the **Unweighted** variant as a default variant.
 
 _Variation point_: **Weight**
@@ -108,6 +109,7 @@ Part of code for selecting one of the variants of **Type**. Also, the default **
 ```
 
 #### Excerpt 2: Implementation of _Exclude_ constraint
+--
 Is shown the usage of `val TYPE = ...` for realizing the **exclude** constrain with Exception Handling
 ```scala
 /*start: Factory pattern*/
