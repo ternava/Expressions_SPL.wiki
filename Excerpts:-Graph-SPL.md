@@ -107,8 +107,30 @@ Part of code for selecting one of the variants of **Type**. Also, the default **
   /* end: strategy pattern */
 }
 ```
-
-#### Excerpt 2: Implementation of _Exclude_ constraint
+#### Excerpt 2: Implementation of _Include_ constraint
+--
+Is shown the usage of `self-tye`-s for realizing the **include / require** constrain
+```scala
+trait DetectCycle {
+```
+```scala
+ /*Detect Cycle requires the Depth First Search*/
+ self: DFS =>
+```
+```scala
+  override def detectCycle(graph: Graph, vertex: Vertex): Boolean = {
+    print("to be checked: "); vertex.printvertex
+    for (i <- 0 to graph.vertices.size - 1) {
+      if (graph.adjMatrix(graph.vertices.indexOf(vertex))(i) != 0 &
+        graph.vertices(i).color == "GREY" &
+        vertex.parent != graph.vertices(i))
+        return true
+    }
+    return false
+  }
+}
+```
+#### Excerpt 3: Implementation of _Exclude_ constraint
 --
 Is shown the usage of `val TYPE = ...` for realizing the **exclude** constrain with Exception Handling
 ```scala
