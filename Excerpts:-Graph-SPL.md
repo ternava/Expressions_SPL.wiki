@@ -109,7 +109,7 @@ Part of code for selecting one of the variants of **Type**. Also, the default **
 ```
 #### Excerpt 2: Implementation of _Include_ constraint
 --
-Is shown the usage of `self-tye`-s for realizing the **include / require** constrain
+Is shown the usage of `self-tye`-s for realizing the **include / require** constraint
 ```scala
 trait DetectCycle {
 ```
@@ -132,7 +132,7 @@ trait DetectCycle {
 ```
 #### Excerpt 3: Implementation of _Exclude_ constraint
 --
-Is shown the usage of `val TYPE = ...` for realizing the **exclude** constrain with Exception Handling
+Is shown the usage of `val TYPE = ...` for realizing the **exclude** constraint with Exception Handling
 ```scala
 /*start: Factory pattern*/
 /*The use of overloading*/
