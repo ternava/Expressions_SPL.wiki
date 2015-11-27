@@ -14,6 +14,9 @@ The available code from the case studies:
 
 
 ## Excerpts
-Some excerpts from the variability implementation in the Graph SPL:
+Some excerpts from the variability implementation in the Graph SPL
 * [**Unweighted** default variant](https://github.com/ternava/Expressions_SPL/wiki/Excerpts:-Graph-SPL#excerpt-1-the-unweighted-default-variant)
 * [**Exclude** constraint](https://github.com/ternava/Expressions_SPL/wiki/Excerpts:-Graph-SPL#excerpt-2-implementation-of-exclude-constraint)
+
+Some excerpts from the variability implementation in the Microwave Oven SPL
+* [**Display Language** variation point](https://github.com/ternava/Expressions_SPL/wiki/Excerpts:-Microwave-Oven-SPL#excerpt-1-display-language-variation-point)
