@@ -1,5 +1,4 @@
 ## A Catalog of Variability Implementation Techniques
-<br>
 * <a href="https://drive.google.com/folderview?id=0B52cFeaixYBbdEI5SDhfMlJMSmM&usp=sharing">The Catalog</a>
 
 ## Case Studies
