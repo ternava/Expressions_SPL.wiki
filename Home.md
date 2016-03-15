@@ -1,5 +1,6 @@
 ## A Catalog of Variability Implementation Techniques
-* <a href="https://drive.google.com/file/d/0B52cFeaixYBbTkpGSnZNXzQwY00/view?usp=sharing">The Catalog</a>
+* <a href="https://drive.google.com/file/d/0B52cFeaixYBbNjFzV0xZRW8xcjg/view?usp=sharing">The Catalog</a>
+* <a href="https://drive.google.com/file/d/0B52cFeaixYBbTkpGSnZNXzQwY00/view?usp=sharing">The Catalog with previous works</a>
 
 ## Case Studies
 The used case studies for experimenting with the _variability realization techniques_ in implementation. Links from them show the source of the case studies introduced as an SPL. Also, additional links show some supported references which we used.
